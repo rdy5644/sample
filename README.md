@@ -10,7 +10,7 @@ Serve this directory from a local HTTP server so the JSON catalog can load:
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000`. The static files can also be deployed directly from the repository root on GitHub Pages; no build step is required.
+Open `http://localhost:8000`. For GitHub Pages, choose **Settings → Pages → Deploy from a branch → `main` → `/(root)`**. The static files are served directly from the repository root; no Actions workflow, server runtime, or build step is required.
 
 ## Catalog data
 
