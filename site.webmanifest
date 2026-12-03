@@ -1,0 +1,12 @@
+{
+  "short_name": "Saikumar Valves",
+  "name": "SAIKUMAR Valves & Cocks | Plumbing & Electrical Wholesale",
+  "icons": [{
+    "src": "icon.png",
+    "type": "image/png",
+    "sizes": "192x192"
+  }],
+  "start_url": "/?utm_source=homescreen",
+  "background_color": "#f6f7f4",
+  "theme_color": "#123b68"
+}

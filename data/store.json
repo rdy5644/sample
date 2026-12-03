@@ -1,0 +1,270 @@
+{
+  "name": "SAIKUMAR Valves & Cocks",
+  "businessType": "Plumbing & electrical wholesale",
+  "description": "Plumbing, piping, bathware, pumps and electrical wholesale products from trusted brands in Rajamahendravaram.",
+  "whatsappPhone": "+918985836691",
+  "phoneNumbers": [
+    "+918985836691",
+    "+918985806697"
+  ],
+  "whatsappNumbers": [
+    "+918985836691",
+    "+918985806697"
+  ],
+  "address": "Main Road, near Chaitanya Furniture, Padmavathi Nagar, Rajamahendravaram, Andhra Pradesh 533106",
+  "googleMapsUrl": "https://maps.app.goo.gl/K9ZsfXp4nEarKF2X9",
+  "openingHours": null,
+  "website": "https://saikumarvalvesandcocks.com",
+  "contactSource": "https://saikumarvalvesandcocks.com",
+  "logo": "img/saikumar-valves-logo.png",
+  "photoNote": "The official website provides a product-range hero image and a logo; no physical storefront photo was found.",
+  "storePhotos": [
+    {
+      "src": "img/saikumar-product-range.png",
+      "alt": "Plumbing product range shown on the Saikumar Valves & Cocks website",
+      "type": "product-range",
+      "source": "https://saikumarvalvesandcocks.com/images/hero-plumbing-products.png"
+    }
+  ],
+  "currency": "INR",
+  "catalogNote": "10,484 products, including 350 listings from the store website across 22 brands. Store-site product and brand images are saved locally. 112 store listings are marked for confirmation. Manufacturer-hosted images are not mirrored; use vendor-approved distributor image feeds for local copies.",
+  "brands": [
+    {
+      "id": "ashirvad",
+      "name": "Ashirvad",
+      "url": "https://www.ashirvad.com/",
+      "categoryTag": "Pipes, Fittings & Water Storage",
+      "description": "Complete plumbing piping systems across PVC, UPVC, CPVC, borewell casing pipes, rainwater management, and multi-layer insulated water storage tanks.",
+      "productCount": 39,
+      "logo": "img/store-catalog/brands/ashirvad.png",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/ashirvad.png"
+    },
+    {
+      "id": "ideal",
+      "name": "Ideal",
+      "url": "",
+      "categoryTag": "Copper & Bronze Valves",
+      "description": "Heavy-duty copper-alloy, bronze, and brass valves including gate valves, ball valves, vertical & horizontal check valves, and suction foot valves.",
+      "productCount": 20,
+      "logo": "img/store-catalog/brands/ideal.svg",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/ideal.svg"
+    },
+    {
+      "id": "zoloto",
+      "name": "ZOLOTO",
+      "url": "https://www.zolotovalves.com/",
+      "categoryTag": "Industrial & Plumbing Ball Valves",
+      "description": "Trusted engineering valves for water, utility, and plumbing pipelines including forged brass and bronze full-bore ball valves.",
+      "productCount": 4,
+      "logo": "img/store-catalog/brands/zoloto.jpg",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/zoloto.jpg"
+    },
+    {
+      "id": "life-valves",
+      "name": "Life Valves",
+      "url": "",
+      "categoryTag": "Gold & Forged Ball Valves, Foot Cocks",
+      "description": "Hot-forged brass quarter-turn ball valves, gold-finish heavy-duty valves, and durable pump suction foot cocks.",
+      "productCount": 12
+    },
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "url": "",
+      "categoryTag": "100% Brass Bathroom Fittings & Taps",
+      "description": "Chrome-plated solid brass fittings including long body & short body taps, pipe bends, swan neck taps, sink cocks, angle valves, washing machine taps, and pillar cocks.",
+      "productCount": 27,
+      "logo": "img/store-catalog/brands/anchor.svg",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/anchor.svg"
+    },
+    {
+      "id": "lk",
+      "name": "L/K",
+      "url": "https://www.lnkfaucets.com/",
+      "categoryTag": "CP Brass Taps, Mixers, Angle Valves & Cocks",
+      "description": "Complete chrome-plated brass range featuring long body & short body taps, wall mixers, angle valves, sink cocks, pillar cocks, pipe bends, diverters, and flush systems.",
+      "productCount": 53,
+      "logo": "img/store-catalog/brands/lk-supremo.png",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/lk-supremo.png"
+    },
+    {
+      "id": "jindal-vignec",
+      "name": "JINDAL CP",
+      "url": "",
+      "categoryTag": "CP Brass Bath & Kitchen Fittings",
+      "description": "Chrome-plated bath and kitchen fittings including wall mixers, angle valves, sink cocks, pillar cocks, pipe long & short bends, swan neck taps, and washing machine taps.",
+      "productCount": 31
+    },
+    {
+      "id": "sonata",
+      "name": "Sonata",
+      "url": "https://www.sonataceramicind.com/",
+      "categoryTag": "Bath Fittings, Wall Mixers & Sanitaryware",
+      "description": "Residential and project bath fittings, 2-in-1 and 3-in-1 wall mixers, and ceramic sanitaryware.",
+      "productCount": 11
+    },
+    {
+      "id": "leo",
+      "name": "LEO",
+      "url": "https://leopump.com/",
+      "categoryTag": "Plastic Taps, PTMT Fittings & Water Pumps",
+      "description": "Rust-free ivory & white PTMT/polymer taps, float valves, pipe clamps, drain traps, and borehole submersible/booster water pumps.",
+      "productCount": 15,
+      "logo": "img/store-catalog/brands/leo.png",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/leo.png"
+    },
+    {
+      "id": "watertec",
+      "name": "Watertec",
+      "url": "https://www.watertecindia.com/",
+      "categoryTag": "100% Virgin Polymer Plastic Taps, Cisterns & Pipes",
+      "description": "Corrosion-proof virgin polymer plastic taps, PTMT bathware, polymer flushing cisterns, and CPVC/uPVC/SWR plumbing pipe systems.",
+      "productCount": 25,
+      "logo": "img/store-catalog/brands/watertec.svg",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/watertec.svg"
+    },
+    {
+      "id": "agl",
+      "name": "AGL",
+      "url": "https://aglasiangranito.com/",
+      "categoryTag": "Bathroom Suites & Ceramic Commodes",
+      "description": "Modern vitreous ceramic bathroom suites, one-piece & wall-hung commodes, concealed cisterns, and designer wash basins.",
+      "productCount": 5
+    },
+    {
+      "id": "plumber",
+      "name": "Plumber Bathware",
+      "url": "https://www.plumberbathware.com/",
+      "categoryTag": "Sanitaryware, Faucets, Showers & Bath Accessories",
+      "description": "Finest bathroom fittings and vitreous ceramic sanitaryware — faucets & mixers, wall-hung/one-piece closets, rain showers, and bath accessories.",
+      "productCount": 32,
+      "logo": "img/store-catalog/brands/plumber.png",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/plumber.png"
+    },
+    {
+      "id": "onida-ibibo",
+      "name": "Onida Ibibo",
+      "url": "https://www.onidabathfitting.com/",
+      "categoryTag": "Stainless & CP Steel Bath Taps & Mixers",
+      "description": "Solid chrome-plated & stainless steel-finish long body taps, short body taps, washing machine taps, and multi-utility wall mixers.",
+      "productCount": 12,
+      "logo": "img/store-catalog/brands/onida-ibibo.png",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/onida-ibibo.png"
+    },
+    {
+      "id": "toy",
+      "name": "Toy",
+      "url": "https://www.toyoindia.in/",
+      "categoryTag": "Showers, Angle Valves, Spouts & Waste Couplings",
+      "description": "Complete Toy range covering all-design overhead & hand showers, shower panels, chrome angle valves, bath spouts, and washbasin & sink waste couplings.",
+      "productCount": 19,
+      "logo": "img/store-catalog/brands/toy.svg",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/toy.svg"
+    },
+    {
+      "id": "rn",
+      "name": "R/N",
+      "url": "https://www.rnvalves.com/",
+      "categoryTag": "Forged Brass Ball Valves",
+      "description": "Precision forged brass quarter-turn ball valves and mini brass ball valves engineered for leak-proof residential and commercial plumbing control.",
+      "productCount": 5,
+      "logo": "img/store-catalog/brands/rn.jpg",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/rn.jpg"
+    },
+    {
+      "id": "ultravolt",
+      "name": "Ultravolt",
+      "url": "https://www.ultravoltwirescables.com/",
+      "categoryTag": "House Wires, Light Duty & Communication Cables",
+      "description": "Aditya Birla Ultravolt electrical wires & cables: NextGen, SafePlus, and GreenCore house wires alongside Safetech, single/multicore flexible, submersible, CCTV, LAN, coaxial, speaker, and switchbox cables.",
+      "productCount": 15,
+      "logo": "img/store-catalog/brands/ultravolt.svg",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/ultravolt.svg"
+    },
+    {
+      "id": "goldmedal",
+      "name": "Goldmedal",
+      "url": "https://www.goldmedalindia.com/",
+      "categoryTag": "Electrical Wires, Switches & Accessories",
+      "description": "Flame-retardant house wiring cables, modular switches, cover plates, sockets, MCBs, lighting, and home electrical appliances.",
+      "productCount": 19,
+      "logo": "img/store-catalog/brands/goldmedal.png",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/goldmedal.png"
+    },
+    {
+      "id": "hp-adhesives",
+      "name": "HP Adhesives",
+      "url": "https://www.hpadhesives.com/",
+      "categoryTag": "CPVC & UPVC Solvent Cements",
+      "description": "High-strength plumbing solvent cements and pipe primers engineered for leak-proof CPVC and UPVC pipe joints.",
+      "productCount": 6,
+      "logo": "img/store-catalog/brands/hp-adhesives.png",
+      "logoSourceUrl": "https://saikumarvalvesandcocks.com/images/brands/hp-adhesives.png"
+    },
+    {
+      "id": "jaquar",
+      "name": "Jaquar",
+      "url": "https://www.jaquar.com/",
+      "categoryTag": "Manufacturer catalogue",
+      "description": "Products from the Jaquar manufacturer catalogue.",
+      "productCount": 6118
+    },
+    {
+      "id": "hindware",
+      "name": "Hindware",
+      "url": "https://hindware.com/",
+      "categoryTag": "Manufacturer catalogue",
+      "description": "Products from the Hindware manufacturer catalogue.",
+      "productCount": 2461
+    },
+    {
+      "id": "kohler",
+      "name": "Kohler",
+      "url": "https://www.kohler.co.in/",
+      "categoryTag": "Manufacturer catalogue",
+      "description": "Products from the Kohler manufacturer catalogue.",
+      "productCount": 1197
+    },
+    {
+      "id": "titan",
+      "name": "Titan",
+      "url": "",
+      "categoryTag": "Requested by store owner",
+      "description": "Titan was named as a carried brand; its official product source was not included on the store website.",
+      "productCount": 0
+    }
+  ],
+  "catalogSources": [
+    {
+      "brand": "Jaquar",
+      "sitemap": "https://www.jaquar.com/sitemap.xml",
+      "sitemapProductPages": 6121,
+      "productsScraped": 6118
+    },
+    {
+      "brand": "Hindware",
+      "sitemap": "https://hindware.com/sitemap.xml",
+      "sitemapProductPages": 2461,
+      "productsScraped": 2461
+    },
+    {
+      "brand": "Kohler",
+      "sitemap": "https://www.kohler.co.in/pdp-sitemap.xml",
+      "sitemapProductPages": 1197,
+      "productsScraped": 1197
+    },
+    {
+      "brand": "Ashirvad",
+      "sitemap": "https://www.ashirvad.com/product-sitemap.xml",
+      "sitemapProductPages": 358,
+      "productsScraped": 358
+    }
+  ],
+  "catalogScrapeErrors": 3,
+  "brandSource": "https://saikumarvalvesandcocks.com/",
+  "brandCount": 22,
+  "storeListedProductCount": 350,
+  "storeWebsiteImages": 233,
+  "storeWebsiteImageErrors": 0,
+  "storeProductsRequireConfirmation": 112
+}

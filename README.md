@@ -1,24 +1,36 @@
-# Saai Kumar Valves & Cocks storefront prototype
+# SAIKUMAR Valves & Cocks
 
-A responsive, no-build storefront for a plumbing and electrical wholesale shop. Open `index.html` in a browser or serve this folder from any static web server.
+Static, responsive wholesale catalog for SAIKUMAR Valves & Cocks in Rajamahendravaram. Browse products by brand or category, search the catalog, build a multi-item quote list, and send product or quote enquiries through WhatsApp.
 
-## Included
+## Run locally
 
-- Product catalog with category, brand and text filters
-- Quote list with adjustable quantities, persisted in local storage
-- Quote enquiry form for name, mobile, email, delivery pincode, area and notes
-- Product-level WhatsApp enquiry links that include the product name and product URL
-- Call, email and WhatsApp contact actions
-- Sourced sample product details and images, with a source link on each catalog card
+Serve this directory from a local HTTP server so the JSON catalog can load:
 
-## Before launch
+```sh
+python3 -m http.server 8000
+```
 
-1. Update the shop name and contact values in `app.js` (`SHOP`) if they change.
-2. Review every sample product, size, image and brand availability against the shop's live stock and approved supplier materials. Image URLs currently point to manufacturer or retailer-hosted assets; use assets the shop is authorized to publish and consider serving them from your own CDN.
-3. Connect `submitQuote()` in `app.js` to the quote backend. It currently prepares a local demo confirmation only and does not send or store customer information on a server.
+Open `http://localhost:8000`. The static files can also be deployed directly from the repository root on GitHub Pages; no build step is required.
 
-## Main files
+## Catalog data
 
-- `index.html` — page structure and quote form
-- `styles.css` — layout and responsive styling
-- `app.js` — catalog data, filters, quote-list and contact interactions
+- `data/store.json` — business details, contact numbers, map link, brand list and source metadata.
+- `data/products.json` — the combined catalog used by the site.
+- `data/store-products.json` — the 350 products listed by the store website, including their specifications and local image paths.
+- `data/scrape-errors.json` — manufacturer sitemap pages that could not be fetched.
+- `img/store-catalog/` — product and brand image assets downloaded from the store's own website.
+
+The current catalog has 10,484 entries across 22 listed brands. Some store-site entries are marked `requires-confirmation`; confirm those model details and availability with the store before quoting. Prices are intentionally quote-only.
+
+## Refresh catalog data
+
+```sh
+python3 scripts/scrape_catalog.py
+python3 scripts/import_store_catalog.py
+```
+
+The equivalent npm commands are `npm run catalog:scrape` and `npm run catalog:store`. Manufacturer product images are retained as source metadata, not copied from manufacturer sites. The store-site images used by its own product listings are cached locally under `img/store-catalog/`.
+
+## Contact details
+
+Phone and WhatsApp numbers, store address and directions are maintained in `data/store.json`. Product-list WhatsApp requests include selected product names, brands, quantities and any available SKUs.
